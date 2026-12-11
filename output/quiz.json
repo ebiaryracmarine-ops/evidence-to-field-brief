@@ -1,0 +1,62 @@
+[
+  {
+    "question": "What is the main effect of point-of-care CRP testing when accompanied by clinical guidance?",
+    "options": [
+      "It reduces immediate antibiotic prescribing in both adults and children.",
+      "It increases patient satisfaction significantly.",
+      "It leads to a higher rate of hospital admissions.",
+      "It improves clinical recovery within 7 days."
+    ],
+    "correct": "A",
+    "explanation": "The source states that point-of-care CRP testing with clinical guidance reduces immediate antibiotic prescribing in both adults and children.",
+    "source_section": "Conclusions"
+  },
+  {
+    "question": "What does the evidence NOT show about point-of-care CRP testing?",
+    "options": [
+      "It reduces immediate antibiotic prescribing.",
+      "It has a significant effect on patient satisfaction.",
+      "Results varied a lot between the studies.",
+      "It can reduce antibiotic prescribing in children with guidance."
+    ],
+    "correct": "B",
+    "explanation": "The source indicates that there is no significant effect of point-of-care CRP testing on patient satisfaction.",
+    "source_section": "Results"
+  },
+  {
+    "question": "What role does guidance play in the effectiveness of point-of-care CRP testing?",
+    "options": [
+      "Guidance is not necessary for reducing antibiotic prescriptions.",
+      "Guidance increases the effectiveness of CRP testing in reducing antibiotic prescriptions.",
+      "Guidance only affects the satisfaction of patients.",
+      "Guidance is only important for adults, not children."
+    ],
+    "correct": "B",
+    "explanation": "The source states that the effect of CRP testing on reducing antibiotic prescriptions increases when guidance on antibiotic prescribing relative to the CRP level is provided.",
+    "source_section": "Results"
+  },
+  {
+    "question": "What happens in children when point-of-care CRP testing is used without guidance?",
+    "options": [
+      "There is a significant reduction in antibiotic prescriptions.",
+      "There is no effect on antibiotic prescriptions.",
+      "There is an increase in hospital admissions.",
+      "There is a significant improvement in clinical recovery."
+    ],
+    "correct": "B",
+    "explanation": "The source indicates that no effect was found in children when point-of-care CRP testing was used without guidance.",
+    "source_section": "Antibiotic prescribing rate"
+  },
+  {
+    "question": "What should a representative NOT claim about point-of-care CRP testing based on the evidence?",
+    "options": [
+      "It reduces immediate antibiotic prescribing with guidance.",
+      "It has no significant effect on clinical recovery.",
+      "It significantly improves patient satisfaction.",
+      "It was tested in studies of both adults and children."
+    ],
+    "correct": "C",
+    "explanation": "The source indicates that point-of-care CRP testing does not have a significant effect on patient satisfaction.",
+    "source_section": "Results"
+  }
+]
